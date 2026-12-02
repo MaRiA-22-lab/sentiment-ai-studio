@@ -1,0 +1,8 @@
+sentiment_app_model/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
